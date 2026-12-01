@@ -10,16 +10,16 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### Sobre mim
 
-- 🎓 Graduando em **Ciência da Computação** no Instituto Federal do Maranhão (IFMA).
-- 🐍 Desenvolvimento focado no ecossistema **Python** e **Análise de Dados**.
-- 📊 Manipulação e visualização de dados com **Pandas, NumPy, SQL e Excel**.
-- 🤖 Estudando **Machine Learning, Inteligência Artificial e automação**.
+- Graduando em **Ciência da Computação** no Instituto Federal do Maranhão (IFMA).
+- Desenvolvimento focado no ecossistema **Python** e **Análise de Dados**.
+- Manipulação e visualização de dados com **Pandas, NumPy, SQL e Excel**.
+- Estudando **Machine Learning, Inteligência Artificial e automação**.
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
 **Linguagens & Foco Principal**
 <div align="left">
@@ -53,7 +53,7 @@
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=CaioAraujoSousa&show_icons=true&locale=pt-br&theme=radical" height="165" alt="Estatísticas do GitHub"/>
@@ -61,7 +61,7 @@
 
 ---
 
-### 🔗 Conecte-se comigo
+### Conecte-se comigo
 
 <div align="center">
   <a href="https://www.linkedin.com/in/caioaraújosousa" target="_blank">
